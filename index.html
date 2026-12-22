@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gravy suite of apps</title>
+<meta name="claude:search" content="A welcome page that links to Gravy's four web apps: Budget Pal, Recipe Pal, Redact Pal and Lyric Pal. Each app is drawn as a chunky game cartridge with its own illustrated label on console grey plastic. Tap one to open it, or pass the page on by email, share button or QR code. Also called an app hub, launcher or landing page.">
+<meta name="description" content="Recipe Pal, Redact Pal, Lyric Pal and Budget Pal. Pick one and it opens in your browser.">
+<meta name="theme-color" content="#DEDDD8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1D1E21" media="(prefers-color-scheme: dark)">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="mobile-web-app-capable" content="yes">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#DEDDD8,#1D1E21);--ink:light-dark(#2B2C30,#EDECE8);--mute:light-dark(#53555B,#ABADB3);--line:light-dark(#BDBCB6,#3A3C41);--cart:light-dark(#F1F0ED,#34363B);--edge:light-dark(#B4B3AD,#111214);--rib:light-dark(#D3D2CC,#26282C);--acc:#F26522}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p{margin:0}h1,h2,h3{text-wrap:balance;font-weight:800;letter-spacing:-.02em;line-height:1.1}
+.in{max-width:1120px;margin:auto;padding-inline:max(16px,4vw)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{padding-block:clamp(28px,5vw,56px) clamp(20px,3vw,32px)}
+h1{font-size:clamp(34px,6vw,52px)}
+header p{margin-top:10px;font-size:18px;color:var(--mute);max-width:52ch}
+</style>
+<header class="in">
+  <h1>Welcome to the Gravy suite of apps</h1>
+  <p>Pick one and it opens in your browser. From there, install the app to your homepage.</p>
+</header>
+
+<style>
+#apps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,2vw,24px);padding-bottom:clamp(36px,6vw,72px)}
+.cart{display:flex;flex-direction:column;color:inherit;text-decoration:none;background:var(--cart);border-radius:14px 14px 20px 20px;padding:0 12px 14px;box-shadow:0 7px 0 var(--edge);transition:transform .12s,box-shadow .12s}
+.cart::before{content:"";height:26px;margin:0 18% 12px;border-radius:0 0 8px 8px;background:repeating-linear-gradient(90deg,var(--rib) 0 7px,var(--edge) 7px 9px)}
+a.cart:hover{transform:translateY(-3px);box-shadow:0 10px 0 var(--edge)}
+a.cart:active{transform:translateY(5px);box-shadow:0 2px 0 var(--edge)}
+a.cart:focus-visible{outline:3px solid var(--acc);outline-offset:4px}
+.cart svg{display:block;width:100%;height:clamp(150px,22vw,210px);border-radius:8px}
+.cart h2{font-size:24px;margin:14px 4px 4px}
+.cart p{margin:0 4px;flex:1}
+.cart small{display:block;margin:8px 4px 0;font-size:14px;color:var(--mute)}
+.go{align-self:flex-start;margin:14px 4px 0;padding:9px 20px;border-radius:99px;background:var(--acc);color:#2B1206;font-weight:800}
+@media(max-width:639px){.cart{grid-column:1/-1}.cart svg{height:170px}}
+</style>
+<main id="apps" class="in">
+  <a class="cart" href="https://gravyfbg.github.io/Recipe-Pal/">
+    <svg viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path fill="#C8381F" d="M0 0h400v200H0z"/><path fill="#A42B16" d="M0 158h400v42H0z"/><path fill="none" stroke="#E8785F" stroke-width="7" stroke-linecap="round" d="M126 50c-12-14 12-20 0-34M160 50c-12-14 12-20 0-34"/><path fill="#7C1D0D" d="M70 168h160l14 10H84z"/><path fill="#F4F2EE" d="M76 84h134v68a18 18 0 0 1-18 18H94a18 18 0 0 1-18-18z"/><path fill="#CFCBC2" d="M176 84h34v68a18 18 0 0 1-18 18h-26q10-8 10-22z"/><path fill="none" stroke="#F4F2EE" stroke-width="10" d="M76 104H58v22h18M210 104h18v22h-18"/><rect x="68" y="70" width="150" height="16" rx="8" fill="#2B2C30"/><circle cx="143" cy="64" r="8" fill="#2B2C30"/><path fill="#7C1D0D" d="M270 170h62l10 8h-62z"/><path fill="#fff" d="M298 118h8v46h-8zM280 164h44v7h-44z"/><path fill="#F7E9E4" d="M256 66h92l-46 56z"/><path fill="#8CC65F" d="M268 80h68l-34 41z"/><circle cx="344" cy="64" r="19" fill="#3F7A1F"/><circle cx="344" cy="64" r="14" fill="#CBE8A8"/><path stroke="#3F7A1F" stroke-width="2.500" d="M344 50v28M330 64h28M334 54l20 20M354 54l-20 20"/></svg>
+    <h2>Recipe Pal</h2>
+    <p>Food and drink recipes in one place, with search and filters for finding the one you want.</p>
+    <small>Google sign-in. Saves to your own Google Drive.</small>
+    <span class="go">Open</span>
+  </a>
+  <a class="cart" href="https://gravyfbg.github.io/Redact-Pal/">
+    <svg viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path fill="#7C95FF" d="M0 0h400v200H0z"/><path fill="#5F79EC" d="M0 130 400 40v160H0z"/><g transform="rotate(-5 200 110)"><path fill="#3049B0" d="M112 40h196v150H112z"/><path fill="#fff" d="M102 30h196v150H102z"/><circle cx="138" cy="70" r="22" fill="#C5CFD8"/><path fill="#8FA0AF" d="M130 63a8 8 0 1 1 16 0 8 8 0 0 1-16 0zM122 85a16 13 0 0 1 32 0q-16 14-32 0z"/><path fill="#101820" d="M172 52h108v15H172zM172 75h70v15h-70zM118 108h162v14H118zM118 130h104v14H118z"/><path stroke="#C5CFD8" stroke-width="6" d="M232 137h48M118 159h132"/></g><g transform="rotate(38 296 128)"><path fill="#101820" d="M284 96h26v88h-26z"/><path fill="#B3261E" d="M284 122h26v62h-26z"/><path fill="#101820" d="m289 96 4-18h8l4 18z"/></g></svg>
+    <h2>Redact Pal</h2>
+    <p>Work through the data broker sites that list you and send each one a removal request.</p>
+    <small>Saves on your device and your own Google Drive.</small>
+    <span class="go">Open</span>
+  </a>
+  <a class="cart" href="https://gravyfbg.github.io/Lyric-Pal/">
+    <svg viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path fill="#F26522" d="M0 0h400v200H0z"/><path fill="#D44E10" d="M0 200 400 60v140z"/><path fill="#9E3707" d="M120 34h122v180H120z"/><path fill="#FFF8EE" d="M110 26h122v180H110z"/><path stroke="#2E6DB4" stroke-width="7" d="M124 48h34"/><path stroke="#55565C" stroke-width="5" d="M124 68h88M124 84h70M124 100h82"/><path stroke="#2EB04F" stroke-width="7" d="M124 126h44"/><path stroke="#55565C" stroke-width="5" d="M124 146h76M124 162h90M124 178h60"/><g transform="rotate(28 260 110)"><path fill="#2B2C30" d="M246 92h36l-7 116h-22z"/><path fill="#55565C" d="M268 92h14l-7 116h-9z"/><circle cx="264" cy="66" r="31" fill="#C9CBD0"/><path fill="#94979E" d="M276 37a31 31 0 0 1-10 60q18-24 10-60z"/><path stroke="#72757C" stroke-width="2.500" d="M236 54h56M233 68h62M240 82h48M250 38v56M264 35v62M278 38v56"/><path fill="#F4C20D" d="M242 90h44v9h-44z"/></g></svg>
+    <h2>Lyric Pal</h2>
+    <p>A songwriting notebook with rhymes, chords, tabs and voice memos next to your verses.</p>
+    <small>Songs save to your own Google Drive.</small>
+    <span class="go">Open</span>
+  </a>
+  <a class="cart" href="https://gravyfbg.github.io/Budget-Pal/">
+    <svg viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path fill="#2E6DB4" d="M0 0h400v200H0z"/><path fill="#245A98" d="M0 150 400 90v110H0z"/><path fill="#173E6B" d="M226 34h92v174h-92z"/><path fill="#fff" d="M216 26h92v168l-11.500-9-11.500 9-11.500-9-11.500 9-11.500-9-11.500 9-11.500-9-11.500 9z"/><path stroke="#9FB2C8" stroke-width="6" d="M230 48h40M230 66h52M230 84h34M230 102h46"/><path stroke="#2B2C30" stroke-width="7" d="M230 134h26M272 134h22"/><g transform="rotate(-10 150 110)"><rect x="66" y="66" width="168" height="104" rx="12" fill="#173E6B"/><rect x="60" y="58" width="168" height="104" rx="12" fill="#F4C20D"/><path fill="#2B2C30" d="M60 78h168v20H60z"/><rect x="76" y="114" width="28" height="20" rx="4" fill="#fff"/><path stroke="#9A7800" stroke-width="6" d="M76 148h70"/></g></svg>
+    <h2>Budget Pal</h2>
+    <p>Track what each person put on their own card, and what the joint account owes them before the card closes.</p>
+    <small>Google sign-in. Saves to your own Google Drive.</small>
+    <span class="go">Open</span>
+  </a>
+</main>
+
+<style>
+footer{border-top:2px solid var(--line);padding-block:clamp(28px,4vw,48px)}
+footer h2{font-size:26px}
+dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:18px 32px;margin:18px 0 0}
+dt{font-weight:800}dd{margin:2px 0 0;color:var(--mute)}
+</style>
+<footer><div class="in">
+  <h2>Keep one on your home screen</h2>
+  <dl>
+    <div><dt>Android</dt><dd>Open the app in Chrome, tap the three-dot menu, then Add to Home screen.</dd></div>
+    <div><dt>iPhone and iPad</dt><dd>Open the app in Safari, tap Share, then Add to Home Screen.</dd></div>
+    <div><dt>Windows</dt><dd>Open the app in Edge or Chrome and use the install option in the address bar or menu.</dd></div>
+  </dl>
+</div></footer>
+<style>
+#share{border-top:2px solid var(--line);padding-block:clamp(28px,4vw,48px)}
+#share h2{font-size:26px}
+.sh{display:grid;grid-template-columns:minmax(0,1fr) 220px;gap:28px clamp(28px,6vw,72px);align-items:center;margin-top:18px}
+.sh label{display:block;font-weight:800;margin-bottom:6px}
+.sh input{width:100%;min-height:48px;padding:10px 14px;font:inherit;color:inherit;background:var(--cart);border:2px solid var(--line);border-radius:12px}
+.sh input:focus-visible,.btn:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.hint{margin-top:8px;font-size:14px;color:var(--mute)}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:9px 20px;border:0;border-radius:99px;font:inherit;font-weight:800;color:inherit;background:none;box-shadow:inset 0 0 0 2px var(--line);text-decoration:none;cursor:pointer}
+.btn.pri{background:var(--acc);color:#2B1206;box-shadow:none}
+.or{margin-top:26px;padding-top:20px;border-top:2px solid var(--line)}
+#say{min-height:24px;margin-top:10px;font-weight:600;overflow-wrap:anywhere}
+figure{margin:0;text-align:center}#qr{display:block;width:100%;border-radius:14px}
+figcaption{margin-top:8px;font-size:14px;color:var(--mute)}
+@media(max-width:639px){.sh{grid-template-columns:minmax(0,1fr)}figure{width:min(240px,100%);margin:auto}}
+</style>
+<section id="share"><div class="in">
+  <h2>Share this page</h2>
+  <div class="sh">
+    <div>
+      <label for="to">Email it to someone</label>
+      <input id="to" type="email" inputmode="email" autocomplete="off" placeholder="name@example.com" aria-describedby="hint">
+      <p class="hint" id="hint">Opens a ready-written email from your own account. You press send, and the address isn't saved here.</p>
+      <div class="btns"><a class="btn pri" id="mail" href="mailto:">Write the email</a><a class="btn" id="gmail" href="https://mail.google.com/mail/?view=cm" target="_blank" rel="noopener">Use Gmail on the web</a></div>
+      <div class="or"><button class="btn pri" id="sharebtn" type="button">Share the link</button><p id="say" role="status"></p></div>
+    </div>
+    <figure><svg id="qr" role="img" aria-label="QR code for gravyfbg.github.io/Gravy-Suite/" viewBox="0 0 37 37" shape-rendering="crispEdges"><path fill="#fff" d="M0 0h37v37H0z"/><path fill="#101114" d="M4 4h1v1h-1zM5 4h1v1h-1zM6 4h1v1h-1zM7 4h1v1h-1zM8 4h1v1h-1zM9 4h1v1h-1zM10 4h1v1h-1zM12 4h1v1h-1zM16 4h1v1h-1zM17 4h1v1h-1zM19 4h1v1h-1zM20 4h1v1h-1zM22 4h1v1h-1zM26 4h1v1h-1zM27 4h1v1h-1zM28 4h1v1h-1zM29 4h1v1h-1zM30 4h1v1h-1zM31 4h1v1h-1zM32 4h1v1h-1zM4 5h1v1h-1zM10 5h1v1h-1zM13 5h1v1h-1zM17 5h1v1h-1zM20 5h1v1h-1zM21 5h1v1h-1zM22 5h1v1h-1zM23 5h1v1h-1zM26 5h1v1h-1zM32 5h1v1h-1zM4 6h1v1h-1zM6 6h1v1h-1zM7 6h1v1h-1zM8 6h1v1h-1zM10 6h1v1h-1zM13 6h1v1h-1zM14 6h1v1h-1zM15 6h1v1h-1zM19 6h1v1h-1zM20 6h1v1h-1zM21 6h1v1h-1zM24 6h1v1h-1zM26 6h1v1h-1zM28 6h1v1h-1zM29 6h1v1h-1zM30 6h1v1h-1zM32 6h1v1h-1zM4 7h1v1h-1zM6 7h1v1h-1zM7 7h1v1h-1zM8 7h1v1h-1zM10 7h1v1h-1zM12 7h1v1h-1zM14 7h1v1h-1zM15 7h1v1h-1zM16 7h1v1h-1zM17 7h1v1h-1zM18 7h1v1h-1zM20 7h1v1h-1zM24 7h1v1h-1zM26 7h1v1h-1zM28 7h1v1h-1zM29 7h1v1h-1zM30 7h1v1h-1zM32 7h1v1h-1zM4 8h1v1h-1zM6 8h1v1h-1zM7 8h1v1h-1zM8 8h1v1h-1zM10 8h1v1h-1zM12 8h1v1h-1zM13 8h1v1h-1zM17 8h1v1h-1zM18 8h1v1h-1zM19 8h1v1h-1zM20 8h1v1h-1zM21 8h1v1h-1zM22 8h1v1h-1zM26 8h1v1h-1zM28 8h1v1h-1zM29 8h1v1h-1zM30 8h1v1h-1zM32 8h1v1h-1zM4 9h1v1h-1zM10 9h1v1h-1zM12 9h1v1h-1zM13 9h1v1h-1zM14 9h1v1h-1zM15 9h1v1h-1zM17 9h1v1h-1zM20 9h1v1h-1zM21 9h1v1h-1zM23 9h1v1h-1zM24 9h1v1h-1zM26 9h1v1h-1zM32 9h1v1h-1zM4 10h1v1h-1zM5 10h1v1h-1zM6 10h1v1h-1zM7 10h1v1h-1zM8 10h1v1h-1zM9 10h1v1h-1zM10 10h1v1h-1zM12 10h1v1h-1zM14 10h1v1h-1zM16 10h1v1h-1zM18 10h1v1h-1zM20 10h1v1h-1zM22 10h1v1h-1zM24 10h1v1h-1zM26 10h1v1h-1zM27 10h1v1h-1zM28 10h1v1h-1zM29 10h1v1h-1zM30 10h1v1h-1zM31 10h1v1h-1zM32 10h1v1h-1zM12 11h1v1h-1zM14 11h1v1h-1zM15 11h1v1h-1zM16 11h1v1h-1zM18 11h1v1h-1zM19 11h1v1h-1zM21 11h1v1h-1zM4 12h1v1h-1zM8 12h1v1h-1zM10 12h1v1h-1zM11 12h1v1h-1zM12 12h1v1h-1zM13 12h1v1h-1zM14 12h1v1h-1zM18 12h1v1h-1zM20 12h1v1h-1zM21 12h1v1h-1zM24 12h1v1h-1zM25 12h1v1h-1zM26 12h1v1h-1zM27 12h1v1h-1zM28 12h1v1h-1zM29 12h1v1h-1zM32 12h1v1h-1zM4 13h1v1h-1zM5 13h1v1h-1zM6 13h1v1h-1zM8 13h1v1h-1zM11 13h1v1h-1zM15 13h1v1h-1zM18 13h1v1h-1zM19 13h1v1h-1zM20 13h1v1h-1zM21 13h1v1h-1zM22 13h1v1h-1zM25 13h1v1h-1zM26 13h1v1h-1zM27 13h1v1h-1zM28 13h1v1h-1zM29 13h1v1h-1zM30 13h1v1h-1zM31 13h1v1h-1zM32 13h1v1h-1zM4 14h1v1h-1zM6 14h1v1h-1zM7 14h1v1h-1zM9 14h1v1h-1zM10 14h1v1h-1zM11 14h1v1h-1zM13 14h1v1h-1zM14 14h1v1h-1zM16 14h1v1h-1zM17 14h1v1h-1zM18 14h1v1h-1zM19 14h1v1h-1zM21 14h1v1h-1zM25 14h1v1h-1zM27 14h1v1h-1zM28 14h1v1h-1zM32 14h1v1h-1zM6 15h1v1h-1zM7 15h1v1h-1zM8 15h1v1h-1zM9 15h1v1h-1zM14 15h1v1h-1zM15 15h1v1h-1zM16 15h1v1h-1zM18 15h1v1h-1zM20 15h1v1h-1zM21 15h1v1h-1zM22 15h1v1h-1zM24 15h1v1h-1zM26 15h1v1h-1zM29 15h1v1h-1zM31 15h1v1h-1zM32 15h1v1h-1zM4 16h1v1h-1zM5 16h1v1h-1zM8 16h1v1h-1zM10 16h1v1h-1zM11 16h1v1h-1zM12 16h1v1h-1zM13 16h1v1h-1zM14 16h1v1h-1zM17 16h1v1h-1zM18 16h1v1h-1zM20 16h1v1h-1zM21 16h1v1h-1zM23 16h1v1h-1zM25 16h1v1h-1zM27 16h1v1h-1zM31 16h1v1h-1zM4 17h1v1h-1zM7 17h1v1h-1zM15 17h1v1h-1zM16 17h1v1h-1zM17 17h1v1h-1zM18 17h1v1h-1zM20 17h1v1h-1zM21 17h1v1h-1zM22 17h1v1h-1zM26 17h1v1h-1zM27 17h1v1h-1zM28 17h1v1h-1zM29 17h1v1h-1zM30 17h1v1h-1zM31 17h1v1h-1zM32 17h1v1h-1zM5 18h1v1h-1zM6 18h1v1h-1zM7 18h1v1h-1zM8 18h1v1h-1zM9 18h1v1h-1zM10 18h1v1h-1zM11 18h1v1h-1zM12 18h1v1h-1zM14 18h1v1h-1zM16 18h1v1h-1zM19 18h1v1h-1zM22 18h1v1h-1zM24 18h1v1h-1zM26 18h1v1h-1zM29 18h1v1h-1zM30 18h1v1h-1zM32 18h1v1h-1zM4 19h1v1h-1zM6 19h1v1h-1zM7 19h1v1h-1zM8 19h1v1h-1zM9 19h1v1h-1zM12 19h1v1h-1zM13 19h1v1h-1zM14 19h1v1h-1zM15 19h1v1h-1zM16 19h1v1h-1zM19 19h1v1h-1zM21 19h1v1h-1zM22 19h1v1h-1zM25 19h1v1h-1zM27 19h1v1h-1zM31 19h1v1h-1zM32 19h1v1h-1zM4 20h1v1h-1zM5 20h1v1h-1zM7 20h1v1h-1zM8 20h1v1h-1zM9 20h1v1h-1zM10 20h1v1h-1zM13 20h1v1h-1zM14 20h1v1h-1zM15 20h1v1h-1zM17 20h1v1h-1zM18 20h1v1h-1zM19 20h1v1h-1zM21 20h1v1h-1zM22 20h1v1h-1zM24 20h1v1h-1zM25 20h1v1h-1zM31 20h1v1h-1zM4 21h1v1h-1zM5 21h1v1h-1zM9 21h1v1h-1zM14 21h1v1h-1zM18 21h1v1h-1zM19 21h1v1h-1zM21 21h1v1h-1zM22 21h1v1h-1zM26 21h1v1h-1zM27 21h1v1h-1zM28 21h1v1h-1zM29 21h1v1h-1zM31 21h1v1h-1zM32 21h1v1h-1zM8 22h1v1h-1zM9 22h1v1h-1zM10 22h1v1h-1zM14 22h1v1h-1zM15 22h1v1h-1zM17 22h1v1h-1zM18 22h1v1h-1zM19 22h1v1h-1zM22 22h1v1h-1zM24 22h1v1h-1zM25 22h1v1h-1zM26 22h1v1h-1zM27 22h1v1h-1zM28 22h1v1h-1zM30 22h1v1h-1zM32 22h1v1h-1zM6 23h1v1h-1zM7 23h1v1h-1zM12 23h1v1h-1zM13 23h1v1h-1zM15 23h1v1h-1zM17 23h1v1h-1zM19 23h1v1h-1zM20 23h1v1h-1zM21 23h1v1h-1zM22 23h1v1h-1zM23 23h1v1h-1zM24 23h1v1h-1zM25 23h1v1h-1zM27 23h1v1h-1zM31 23h1v1h-1zM32 23h1v1h-1zM4 24h1v1h-1zM5 24h1v1h-1zM8 24h1v1h-1zM9 24h1v1h-1zM10 24h1v1h-1zM11 24h1v1h-1zM12 24h1v1h-1zM13 24h1v1h-1zM14 24h1v1h-1zM17 24h1v1h-1zM19 24h1v1h-1zM20 24h1v1h-1zM23 24h1v1h-1zM24 24h1v1h-1zM25 24h1v1h-1zM26 24h1v1h-1zM27 24h1v1h-1zM28 24h1v1h-1zM29 24h1v1h-1zM32 24h1v1h-1zM12 25h1v1h-1zM15 25h1v1h-1zM17 25h1v1h-1zM18 25h1v1h-1zM19 25h1v1h-1zM20 25h1v1h-1zM22 25h1v1h-1zM23 25h1v1h-1zM24 25h1v1h-1zM28 25h1v1h-1zM32 25h1v1h-1zM4 26h1v1h-1zM5 26h1v1h-1zM6 26h1v1h-1zM7 26h1v1h-1zM8 26h1v1h-1zM9 26h1v1h-1zM10 26h1v1h-1zM12 26h1v1h-1zM14 26h1v1h-1zM15 26h1v1h-1zM19 26h1v1h-1zM20 26h1v1h-1zM22 26h1v1h-1zM23 26h1v1h-1zM24 26h1v1h-1zM26 26h1v1h-1zM28 26h1v1h-1zM29 26h1v1h-1zM30 26h1v1h-1zM32 26h1v1h-1zM4 27h1v1h-1zM10 27h1v1h-1zM13 27h1v1h-1zM16 27h1v1h-1zM18 27h1v1h-1zM21 27h1v1h-1zM22 27h1v1h-1zM23 27h1v1h-1zM24 27h1v1h-1zM28 27h1v1h-1zM4 28h1v1h-1zM6 28h1v1h-1zM7 28h1v1h-1zM8 28h1v1h-1zM10 28h1v1h-1zM12 28h1v1h-1zM13 28h1v1h-1zM14 28h1v1h-1zM16 28h1v1h-1zM17 28h1v1h-1zM18 28h1v1h-1zM20 28h1v1h-1zM21 28h1v1h-1zM23 28h1v1h-1zM24 28h1v1h-1zM25 28h1v1h-1zM26 28h1v1h-1zM27 28h1v1h-1zM28 28h1v1h-1zM29 28h1v1h-1zM31 28h1v1h-1zM4 29h1v1h-1zM6 29h1v1h-1zM7 29h1v1h-1zM8 29h1v1h-1zM10 29h1v1h-1zM14 29h1v1h-1zM17 29h1v1h-1zM19 29h1v1h-1zM20 29h1v1h-1zM23 29h1v1h-1zM25 29h1v1h-1zM27 29h1v1h-1zM32 29h1v1h-1zM4 30h1v1h-1zM6 30h1v1h-1zM7 30h1v1h-1zM8 30h1v1h-1zM10 30h1v1h-1zM13 30h1v1h-1zM15 30h1v1h-1zM16 30h1v1h-1zM17 30h1v1h-1zM19 30h1v1h-1zM23 30h1v1h-1zM24 30h1v1h-1zM25 30h1v1h-1zM29 30h1v1h-1zM30 30h1v1h-1zM31 30h1v1h-1zM32 30h1v1h-1zM4 31h1v1h-1zM10 31h1v1h-1zM13 31h1v1h-1zM14 31h1v1h-1zM19 31h1v1h-1zM20 31h1v1h-1zM21 31h1v1h-1zM24 31h1v1h-1zM26 31h1v1h-1zM28 31h1v1h-1zM29 31h1v1h-1zM31 31h1v1h-1zM32 31h1v1h-1zM4 32h1v1h-1zM5 32h1v1h-1zM6 32h1v1h-1zM7 32h1v1h-1zM8 32h1v1h-1zM9 32h1v1h-1zM10 32h1v1h-1zM12 32h1v1h-1zM13 32h1v1h-1zM16 32h1v1h-1zM18 32h1v1h-1zM21 32h1v1h-1zM23 32h1v1h-1zM24 32h1v1h-1zM25 32h1v1h-1zM26 32h1v1h-1zM27 32h1v1h-1zM28 32h1v1h-1zM29 32h1v1h-1zM31 32h1v1h-1z"/></svg><figcaption>Scan to open this page on another phone</figcaption></figure>
+  </div>
+</div></section>
+
+<style>
+#about{border-top:2px solid var(--line);padding-block:20px 36px;color:var(--mute);font-size:15px}
+#about summary{cursor:pointer;font-weight:800;color:var(--ink);min-height:44px;display:flex;align-items:center;gap:8px}
+#about summary::after{content:"";width:8px;height:8px;border:solid;border-width:0 2px 2px 0;transform:rotate(45deg) translate(-2px,-2px)}
+#about details[open] summary::after{transform:rotate(-135deg) translate(-2px,-2px)}
+#about h3{font-size:16px;color:var(--ink);margin-top:10px}#about ul{margin:4px 0 12px;padding-left:20px}
+#about a{color:inherit;display:inline-block;padding-block:10px}
+</style>
+<section id="about"><div class="in">
+  <details><summary>Update log</summary><div id="log"></div></details>
+  <a href="privacy.html">Privacy</a> &nbsp;·&nbsp; Version <span id="ver"></span>
+</div></section>
+<script>
+const APP_VERSION="1.0";
+const CHANGELOG=[
+ ["12/22/26","1.0",["First version: Recipe Pal, Redact Pal, Lyric Pal and Budget Pal in one place","Share the page by email, share button or QR code","Installable, and opens with no signal"]],
+];
+document.getElementById("ver").textContent=APP_VERSION;
+document.getElementById("log").innerHTML=CHANGELOG.map(([d,v,l])=>`<h3>${d}</h3><ul>${l.map(x=>`<li>${x}</li>`).join("")}</ul>`).join("");
+if("serviceWorker" in navigator&&location.hostname!=="claude.ai")addEventListener("load",()=>{try{navigator.serviceWorker.register("sw.js").catch(()=>{})}catch(e){}});
+</script>
+<script>
+{
+const URL_="https://gravyfbg.github.io/Gravy-Suite/",$=i=>document.getElementById(i),to=$("to"),E=encodeURIComponent;
+const sub="Take a look at the Gravy suite of apps",body="Here are some apps you can use in your browser: Recipe Pal, Redact Pal, Lyric Pal and Budget Pal.\n\n"+URL_;
+const links=()=>{const a=E(to.value.trim()).replace(/%40/g,"@");
+  $("mail").href=`mailto:${a}?subject=${E(sub)}&body=${E(body)}`;
+  $("gmail").href=`https://mail.google.com/mail/?view=cm&fs=1&to=${E(to.value.trim())}&su=${E(sub)}&body=${E(body)}`};
+to.addEventListener("input",links);links();
+to.addEventListener("keydown",e=>{if(e.key==="Enter")$("mail").click()});
+for(const i of ["mail","gmail"])$(i).addEventListener("click",e=>{links();to.required=true;if(!to.reportValidity())e.preventDefault();to.required=false});
+$("sharebtn").addEventListener("click",async()=>{
+  $("say").textContent="";
+  if(navigator.share){try{await navigator.share({title:"Gravy suite of apps",url:URL_});return}catch(e){if(e.name==="AbortError")return}}
+  try{await navigator.clipboard.writeText(URL_);$("say").textContent="Link copied. Paste it anywhere."}
+  catch(e){$("say").textContent="Copy this link: "+URL_}
+});
+const h=window.claude?.hot;h?.snapshot?.(()=>({to:to.value}));h?.ready?.(d=>{if(d?.to){to.value=d.to;links()}});
+}
+</script>
+</body>
+</html>
