@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Gravy suite of apps</title>
+<title>Gravy Suite</title>
 <meta name="claude:search" content="A welcome page that links to Gravy's four web apps: Budget Pal, Recipe Pal, Redact Pal and Lyric Pal. Each app is drawn as a chunky game cartridge with its own illustrated label on console grey plastic. Tap one to open it, or pass the page on by email, share button or QR code. Also called an app hub, launcher or landing page.">
 <meta name="description" content="Recipe Pal, Redact Pal, Lyric Pal and Budget Pal. Pick one and it opens in your browser.">
 <meta name="theme-color" content="#DEDDD8" media="(prefers-color-scheme: light)">
@@ -27,11 +27,11 @@ h1,h2,h3,p{margin:0}h1,h2,h3{text-wrap:balance;font-weight:800;letter-spacing:-.
 <style>
 header{padding-block:clamp(28px,5vw,56px) clamp(20px,3vw,32px)}
 h1{font-size:clamp(34px,6vw,52px)}
-header p{margin-top:10px;font-size:18px;color:var(--mute);max-width:52ch}
+header p{margin-top:10px;font-size:18px;color:var(--mute);max-width:60ch}
 </style>
 <header class="in">
-  <h1>Welcome to the Gravy suite of apps</h1>
-  <p>Pick one and it opens in your browser. From there, install the app to your homepage.</p>
+  <h1>Welcome to the Gravy Suite</h1>
+  <p>Select an app. It will open in your browser. Install the app to your homepage. The apps will ask you to sign in and grant access to your Google account. This is for the auto backing up of your app data.</p>
 </header>
 
 <style>
@@ -137,8 +137,9 @@ figcaption{margin-top:8px;font-size:14px;color:var(--mute)}
   <a href="privacy.html">Privacy</a> &nbsp;·&nbsp; Version <span id="ver"></span>
 </div></section>
 <script>
-const APP_VERSION="1.0";
+const APP_VERSION="1.1";
 const CHANGELOG=[
+ ["12/22/26","1.1",["New title: Welcome to the Gravy Suite","The intro now explains why the apps ask you to sign in with Google"]],
  ["12/22/26","1.0",["First version: Recipe Pal, Redact Pal, Lyric Pal and Budget Pal in one place","Share the page by email, share button or QR code","Installable, and opens with no signal"]],
 ];
 document.getElementById("ver").textContent=APP_VERSION;
@@ -148,7 +149,7 @@ if("serviceWorker" in navigator&&location.hostname!=="claude.ai")addEventListene
 <script>
 {
 const URL_="https://gravyfbg.github.io/Gravy-Suite/",$=i=>document.getElementById(i),to=$("to"),E=encodeURIComponent;
-const sub="Take a look at the Gravy suite of apps",body="Here are some apps you can use in your browser: Recipe Pal, Redact Pal, Lyric Pal and Budget Pal.\n\n"+URL_;
+const sub="Take a look at the Gravy Suite",body="Here are some apps you can use in your browser: Recipe Pal, Redact Pal, Lyric Pal and Budget Pal.\n\n"+URL_;
 const links=()=>{const a=E(to.value.trim()).replace(/%40/g,"@");
   $("mail").href=`mailto:${a}?subject=${E(sub)}&body=${E(body)}`;
   $("gmail").href=`https://mail.google.com/mail/?view=cm&fs=1&to=${E(to.value.trim())}&su=${E(sub)}&body=${E(body)}`};
@@ -157,7 +158,7 @@ to.addEventListener("keydown",e=>{if(e.key==="Enter")$("mail").click()});
 for(const i of ["mail","gmail"])$(i).addEventListener("click",e=>{links();to.required=true;if(!to.reportValidity())e.preventDefault();to.required=false});
 $("sharebtn").addEventListener("click",async()=>{
   $("say").textContent="";
-  if(navigator.share){try{await navigator.share({title:"Gravy suite of apps",url:URL_});return}catch(e){if(e.name==="AbortError")return}}
+  if(navigator.share){try{await navigator.share({title:"Gravy Suite",url:URL_});return}catch(e){if(e.name==="AbortError")return}}
   try{await navigator.clipboard.writeText(URL_);$("say").textContent="Link copied. Paste it anywhere."}
   catch(e){$("say").textContent="Copy this link: "+URL_}
 });

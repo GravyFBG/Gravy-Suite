@@ -1,7 +1,7 @@
 // Makes Gravy Suite installable and lets it open with no signal.
 // The page itself: network first (so updates show up right away), saved copy when offline.
 // Every app on gravyfbg.github.io shares one storage area, so this only ever clears its own old copies.
-const CACHE = 'gravy-suite-v1.0';
+const CACHE = 'gravy-suite-v1.1';
 const FONTS = 'gravy-suite-fonts';
 const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'privacy.html', 'icon-192.png', 'icon-512.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL))); self.skipWaiting(); });
