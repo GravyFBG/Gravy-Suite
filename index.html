@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Gravy Suite</title>
-<meta name="claude:search" content="A welcome page that links to Gravy's four web apps: Budget Pal, Recipe Pal, Redact Pal and Lyric Pal. Each app is drawn as a chunky game cartridge with its own illustrated label on console grey plastic. Tap one to open it, or pass the page on by email, share button or QR code. Also called an app hub, launcher or landing page.">
-<meta name="description" content="Recipe Pal, Redact Pal, Lyric Pal and Budget Pal. Pick one and it opens in your browser.">
+<meta name="claude:search" content="A welcome page that links to Gravy's five web apps: Recipe Pal, Redact Pal, Lyric Pal, Budget Pal and Weather Pal. Each app is drawn as a chunky game cartridge with its own illustrated label on console grey plastic. Tap one to open it, or pass the page on by email, share button or QR code. Also called an app hub, launcher or landing page.">
+<meta name="description" content="Recipe Pal, Redact Pal, Lyric Pal, Budget Pal and Weather Pal. Pick one and it opens in your browser.">
 <meta name="theme-color" content="#DEDDD8" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#1D1E21" media="(prefers-color-scheme: dark)">
 <link rel="manifest" href="manifest.webmanifest">
@@ -46,6 +46,9 @@ a.cart:focus-visible{outline:3px solid var(--acc);outline-offset:4px}
 .cart p{margin:0 4px;flex:1}
 .cart small{display:block;margin:8px 4px 0;font-size:14px;color:var(--mute)}
 .go{align-self:flex-start;margin:14px 4px 0;padding:9px 20px;border-radius:99px;background:var(--acc);color:#2B1206;font-weight:800}
+@media(min-width:640px){.cart:last-child:nth-child(odd){grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto auto 1fr auto auto;column-gap:24px}
+.cart:last-child:nth-child(odd)::before{grid-column:1/-1;margin-inline:34%}.cart:last-child:nth-child(odd) svg{grid-row:2/7}.cart:last-child:nth-child(odd)>:not(svg){grid-column:2}.cart:last-child:nth-child(odd)::before{grid-column:1/-1}
+.cart:last-child:nth-child(odd){grid-template-rows:auto auto auto auto 1fr}.cart:last-child:nth-child(odd) .go{align-self:end;justify-self:start}}
 @media(max-width:639px){.cart{grid-column:1/-1}.cart svg{height:170px}}
 </style>
 <main id="apps" class="in">
@@ -75,6 +78,13 @@ a.cart:focus-visible{outline:3px solid var(--acc);outline-offset:4px}
     <h2>Budget Pal</h2>
     <p>Track what each person put on their own card, and what the joint account owes them before the card closes.</p>
     <small>Google sign-in. Saves to your own Google Drive.</small>
+    <span class="go">Open</span>
+  </a>
+  <a class="cart" href="https://gravyfbg.github.io/Weather-Pal/">
+    <svg viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path fill="#1B8A8F" d="M0 0h400v200H0z"/><path fill="#14707A" d="M0 160 400 70v130H0z"/><circle cx="158" cy="108" r="76" fill="#0B3F49"/><circle cx="152" cy="102" r="76" fill="#0F2A3A"/><path fill="#1F5C66" d="M152 102 152 26A76 76 0 0 1 218 64z"/><path fill="#2EB04F" d="M100 108c-6-16 8-30 24-27 8-14 32-12 36 3 16 0 22 18 11 28 2 15-14 22-26 15-14 11-40 3-45-19z"/><path fill="#F4C20D" d="M116 106c-2-11 9-17 18-12 8-8 22-3 22 7 9 5 5 17-5 16-9 8-33 4-35-11z"/><path fill="#E0402A" d="M128 106c0-7 9-9 13-4 8-1 10 9 3 11-7 4-16 1-16-7z"/><g fill="none" stroke="#7FC4C6" stroke-width="2"><circle cx="152" cy="102" r="50"/><circle cx="152" cy="102" r="25"/><path d="M76 102h152M152 26v152"/></g><circle cx="152" cy="102" r="76" fill="none" stroke="#EDECE8" stroke-width="6"/><circle cx="322" cy="62" r="27" fill="#F4C20D"/><path fill="#fff" d="M250 124a22 22 0 0 1 3-44 32 32 0 0 1 60-7 27 27 0 0 1 31 51z"/><path fill="#CBD5DB" d="M250 124a22 22 0 0 1-20-14c30 6 92 6 132-14a27 27 0 0 1-18 28z"/><path stroke="#BDE6F5" stroke-width="7" stroke-linecap="round" d="m262 138-8 20M290 138l-12 32M318 138l-8 20M342 138l-10 28"/></svg>
+    <h2>Weather Pal</h2>
+    <p>Live US weather built around a smooth storm radar, with warnings and a 7-day forecast.</p>
+    <small>No sign-in needed. US only.</small>
     <span class="go">Open</span>
   </a>
 </main>
@@ -137,8 +147,12 @@ figcaption{margin-top:8px;font-size:14px;color:var(--mute)}
   <a href="privacy.html">Privacy</a> &nbsp;·&nbsp; Version <span id="ver"></span>
 </div></section>
 <script>
-const APP_VERSION="1.1";
+const APP_VERSION="1.5";
 const CHANGELOG=[
+ ["12/26/26","1.5",["The glass animation is now one second, then the app opens"]],
+ ["12/26/26","1.4",["The broken glass now drops straight back, away from the screen","Smoother: rebuilt to run at your screen’s full frame rate, with fewer pieces on devices that can’t keep up"]],
+ ["12/26/26","1.3",["Tapping an app now shatters the page like glass and drops it into the dark before the app opens. Tap again to skip","The animation is off if your device is set to reduce motion"]],
+ ["12/26/26","1.2",["Added Weather Pal: live US weather and storm radar"]],
  ["12/22/26","1.1",["New title: Welcome to the Gravy Suite","The intro now explains why the apps ask you to sign in with Google"]],
  ["12/22/26","1.0",["First version: Recipe Pal, Redact Pal, Lyric Pal and Budget Pal in one place","Share the page by email, share button or QR code","Installable, and opens with no signal"]],
 ];
@@ -149,7 +163,7 @@ if("serviceWorker" in navigator&&location.hostname!=="claude.ai")addEventListene
 <script>
 {
 const URL_="https://gravyfbg.github.io/Gravy-Suite/",$=i=>document.getElementById(i),to=$("to"),E=encodeURIComponent;
-const sub="Take a look at the Gravy Suite",body="Here are some apps you can use in your browser: Recipe Pal, Redact Pal, Lyric Pal and Budget Pal.\n\n"+URL_;
+const sub="Take a look at the Gravy Suite",body="Here are some apps you can use in your browser: Recipe Pal, Redact Pal, Lyric Pal, Budget Pal and Weather Pal.\n\n"+URL_;
 const links=()=>{const a=E(to.value.trim()).replace(/%40/g,"@");
   $("mail").href=`mailto:${a}?subject=${E(sub)}&body=${E(body)}`;
   $("gmail").href=`https://mail.google.com/mail/?view=cm&fs=1&to=${E(to.value.trim())}&su=${E(sub)}&body=${E(body)}`};
@@ -163,6 +177,79 @@ $("sharebtn").addEventListener("click",async()=>{
   catch(e){$("say").textContent="Copy this link: "+URL_}
 });
 const h=window.claude?.hot;h?.snapshot?.(()=>({to:to.value}));h?.ready?.(d=>{if(d?.to){to.value=d.to;links()}});
+}
+</script>
+<style>
+#abyss{position:fixed;inset:0;z-index:999;overflow:hidden;perspective:900px;touch-action:none;cursor:pointer}
+#abyss>*{position:absolute;will-change:transform,opacity}
+#abyss>i{inset:0;background:#000}
+#abyss>div>div{position:absolute;inset:0;overflow:hidden;background:var(--bg)}
+#abyss>div>div>*{position:absolute}
+#abyss>div>div>svg{inset:0;width:100%;height:100%}
+</style>
+<script>
+// Tapping an app: the page cracks from the tap point like glass and drops straight back into the dark, then the app opens.
+// Each piece of glass is a small window onto a copy of the page. To stay at the screen's full frame rate, every piece is
+// drawn once as a flat picture (the cut is on the inner div) and only moved and faded after that, which the graphics chip does.
+// If a device still can't keep up, it gets fewer pieces next time.
+// A second tap skips it. Off for people who turn off animations.
+{
+const BLOCKS="header,.cart,footer,#share,#about",rnd=(a,b)=>a+Math.random()*(b-a);
+const spokes=v=>{try{if(v)localStorage.setItem("gravysuite.spokes",v);return Math.min(10,Math.max(5,+localStorage.getItem("gravysuite.spokes")||10))}catch(e){return v||10}};
+let busy=false,pass=false,timers=[],run=0;
+const reset=()=>{run++;timers.forEach(clearTimeout);timers=[];document.getElementById("abyss")?.remove();busy=false};
+// cut polygon p down to the part inside the screen
+const clip=(p,W,H)=>{for(const [i,lim,s] of [[0,0,1],[0,W,-1],[1,0,1],[1,H,-1]]){const o=[],d=q=>(q[i]-lim)*s;
+  p.forEach((b,k)=>{const a=p[(k+p.length-1)%p.length],da=d(a),db=d(b);if((da>=0)!==(db>=0)){const t=da/(da-db);o.push([a[0]+(b[0]-a[0])*t,a[1]+(b[1]-a[1])*t])}if(db>=0)o.push(b)});p=o;if(p.length<3)return[]}return p};
+function shatter(cx,cy,go){ // one second from tap to opening the app
+  const tapped=performance.now(),end=1000;
+  const W=document.documentElement.clientWidth,H=innerHeight,far=Math.hypot(Math.max(cx,W-cx),Math.max(cy,H-cy)),n=spokes(),anims=[];
+  const src=[...document.querySelectorAll(BLOCKS)].map(e=>e.getBoundingClientRect()),page=document.createElement("div");
+  for(const e of document.body.children)if(!/^(STYLE|SCRIPT)$/.test(e.tagName))page.append(e.cloneNode(true));
+  page.querySelectorAll("style,script").forEach(e=>e.remove());
+  page.style.cssText=`width:${W}px;height:${document.body.offsetHeight}px`;
+  const rings=[0,far*.2,far*.5,far*1.5],off=rnd(0,1),ang=Array.from({length:n},(_,i)=>(i+off+rnd(-.28,.28))*2*Math.PI/n);
+  const pt=rings.map((r,j)=>ang.map(a=>{const q=j===3?r:r*rnd(.75,1.25);return[cx+Math.cos(a)*q,cy+Math.sin(a)*q]}));
+  const box=document.createElement("div");box.id="abyss";box.setAttribute("aria-hidden","true");
+  const dark=document.createElement("i");box.append(dark);anims.push(dark.animate([{opacity:0},{opacity:1}],{duration:1,delay:125,fill:"both"}));
+  for(let j=0;j<3;j++)for(let i=0;i<n;i++){
+    const k=(i+1)%n,p=clip(j?[pt[j][i],pt[j+1][i],pt[j+1][k],pt[j][k]]:[[cx,cy],pt[1][i],pt[1][k]],W,H);if(p.length<3)continue;
+    const xs=p.map(q=>q[0]),ys=p.map(q=>q[1]),x=Math.floor(Math.min(...xs)),y=Math.floor(Math.min(...ys)),w=Math.ceil(Math.max(...xs))-x,h=Math.ceil(Math.max(...ys))-y;if(w<2||h<2)continue;
+    const s=document.createElement("div"),f=document.createElement("div"),c=page.cloneNode(true),poly=p.map(q=>[(q[0]-x).toFixed(1),(q[1]-y).toFixed(1)]);s.inert=true;
+    c.querySelectorAll(BLOCKS).forEach((e,m)=>{const r=src[m];if(r.right<x||r.left>x+w||r.bottom+12<y||r.top>y+h){e.replaceChildren();e.style.height=r.height+"px";e.style.visibility="hidden"}});
+    c.style.left=-x+"px";c.style.top=-y-scrollY+"px";
+    s.style.cssText=`left:${x}px;top:${y}px;width:${w}px;height:${h}px`;f.style.clipPath=`polygon(${poly.map(q=>q[0]+"px "+q[1]+"px").join()})`;
+    s.append(f);f.append(c);f.insertAdjacentHTML("beforeend",`<svg viewBox="0 0 ${w} ${h}"><polygon points="${poly.join(" ")}" fill="#fff" fill-opacity="${rnd(0,.16).toFixed(2)}" stroke="#fff" stroke-width="3"/><polygon points="${poly.join(" ")}" fill="none" stroke="#000" stroke-opacity=".45" stroke-width="1"/></svg>`);
+    box.append(s);
+    const d=Math.min(1,Math.hypot(x+w/2-cx,y+h/2-cy)/far),wait=140+d*130+rnd(0,50),dur=960-wait-rnd(0,40),T=wait+dur,R=m=>rnd(-m,m);
+    const spin=[R(150),R(150),R(50)],turn=m=>`rotateX(${spin[0]*m}deg) rotateY(${spin[1]*m}deg) rotateZ(${spin[2]*m}deg)`,at=d*100/T;
+    // appears with its cracked edges, holds, then goes straight back, speeding up
+    anims.push(s.animate([{offset:0,opacity:.01,transform:"translateZ(0)",easing:"steps(1,end)"},{offset:at+.001,opacity:1,transform:"translateZ(0)"},
+      {offset:wait/T,opacity:1,transform:"translateZ(0) "+turn(0),easing:"cubic-bezier(.5,0,.85,.45)"},
+      {offset:(wait+dur*.72)/T,opacity:1,transform:`translateZ(-3000px) ${turn(.6)}`,easing:"linear"},
+      {offset:1,opacity:0,transform:`translateZ(-7500px) ${turn(1)}`}],{duration:T,fill:"both"}));
+  }
+  anims.forEach(a=>a.pause());
+  box.addEventListener("click",go);document.body.append(box);
+  // give the pieces two frames to be drawn before anything moves, then time the frames as they go
+  const me=++run;let t0=0,c=0;
+  requestAnimationFrame(()=>requestAnimationFrame(()=>{if(me!==run)return;anims.forEach(a=>a.play());timers.push(setTimeout(go,end-(performance.now()-tapped)));
+    const tick=t=>{if(me!==run)return;if(!t0)t0=t;else c++;if(t-t0<end-200)requestAnimationFrame(tick);else if(!document.hidden&&(t-t0)/c>18.5)spokes(n-2)};requestAnimationFrame(tick)}));
+}
+document.getElementById("apps").addEventListener("click",e=>{
+  const a=e.target.closest("a.cart");if(!a||pass||e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
+  if(!Element.prototype.animate||matchMedia("(prefers-reduced-motion:reduce)").matches)return;
+  e.preventDefault();if(busy)return;busy=true;
+  let gone=false;const go=()=>{if(gone)return;gone=true;timers.forEach(clearTimeout);pass=true;a.click();pass=false;timers=[setTimeout(reset,5000)]};
+  try{
+    const l=document.createElement("link");l.rel="prefetch";l.href=a.href;document.head.append(l); // start loading the app while the glass falls
+    const r=a.getBoundingClientRect(),key=!e.detail;
+    shatter(key?r.left+r.width/2:e.clientX,key?r.top+r.height/2:e.clientY,go);
+  }catch(_){go();reset()}
+});
+// put the page back together when someone returns to it
+addEventListener("pageshow",e=>{if(e.persisted)reset()});
+document.addEventListener("visibilitychange",()=>{if(!document.hidden)reset()});
 }
 </script>
 </body>

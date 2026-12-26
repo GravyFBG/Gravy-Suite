@@ -1,6 +1,6 @@
 # Gravy Suite
 
-The welcome page for the Gravy suite of apps: Recipe Pal, Redact Pal, Lyric Pal and Budget Pal. It links to each one and can be shared by email, share button or QR code.
+The welcome page for the Gravy suite of apps: Recipe Pal, Redact Pal, Lyric Pal, Budget Pal and Weather Pal. It links to each one and can be shared by email, share button or QR code.
 
 - Runs entirely in the browser (installable as a home-screen app). Hosted on GitHub Pages at **https://gravyfbg.github.io/Gravy-Suite/**.
 - Works offline once opened, though the apps it links to each keep their own offline copy.
